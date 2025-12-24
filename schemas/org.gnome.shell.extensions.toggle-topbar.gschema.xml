@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.toggle-topbar" path="/org/gnome/shell/extensions/toggle-topbar/">
+    <key name="toggle-topbar-shortcut" type="as">
+     <!-- <default>['&lt;Super&gt;k']</default> -->
+     <default>['&lt;Control&gt;&lt;Super&gt;t']</default>
+     <summary>Toggle topbar keyboard shortcut</summary>
+    </key>
+
+    <key name="topbar-visible" type="b">
+      <default>false</default>
+      <summary>Topbar visibility</summary>
+    </key>
+  </schema>
+</schemalist> 
