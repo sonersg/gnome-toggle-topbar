@@ -1,7 +1,7 @@
 {
-  "uuid": "gnome-toggle-topbar@sonersg",
+  "uuid": "gnome-toggle-topbar@sonersg.ext",
   "name": "Toggle Topbar",
-  "description": "Set a keyboard shortcut to hide/unhide topbar.",
+  "description": "Control + Super + T keyboard shortcut to hide/unhide topbar.",
   "shell-version": ["45", "46", "47", "48", "49"],
   "url": "https://github.com/sonersg/gnome-toggle-topbar",
   "settings-schema": "org.gnome.shell.extensions.toggle-topbar",

@@ -2,12 +2,10 @@
 
 # GNOME Toggle Topbar
 
-![Preview](preview1.png)
-
 ### Intro
 
 Toggle the visibility of GNOME topbar with **Control + Super + T**
-You can also set custom shortcut using extension settings.
+In future, you may be able to set custom shortcut using extension settings, or maybe not.
 
 ### Installation
 
@@ -21,13 +19,13 @@ For manual installation, you need to have **git** and **glib** installed on your
 
 git clone https://github.com/sonersg/gnome-toggle-topbar
 
-mv gnome-toggle-topbar gnome-toggle-topbar@sonersg
+mv gnome-toggle-topbar gnome-toggle-topbar@sonersg.ext
 
-mv gnome-toggle-topbar@sonersg ~/.local/share/gnome-shell/extensions/
+mv gnome-toggle-topbar@sonersg.ext ~/.local/share/gnome-shell/extensions/
 
-glib-compile-schemas ~/.local/share/gnome-shell/extensions/gnome-toggle-topbar@sonersg/schemas
+glib-compile-schemas ~/.local/share/gnome-shell/extensions/gnome-toggle-topbar@sonersg.ext/schemas
 
-gnome-extensions enable gnome-toggle-topbar@sonersg
+gnome-extensions enable gnome-toggle-topbar@sonersg.ext
 
 ```
 
@@ -36,11 +34,11 @@ gnome-extensions enable gnome-toggle-topbar@sonersg
 #### To Compile Schema with NIX Package Manager
 
 ```bash
-nix-shell -p glib --run "glib-compile-schemas ~/.local/share/gnome-shell/extensions/gnome-toggle-topbar@sonersg/schemas"
+nix-shell -p glib --run "glib-compile-schemas ~/.local/share/gnome-shell/extensions/gnome-toggle-topbar@sonersg.ext/schemas"
 ```
 
 ### My Other GNOME Extensions
 
-[Desktop Analog Clock](https://extensions.gnome.org/)
-[Transparent Windows](https://extensions.gnome.org/)
-[Hide Topbar](https://extensions.gnome.org/)
+- [Desktop Analog Clock](https://extensions.gnome.org/extension/9050/desktop-analog-clock/)
+- [Hide Topbar](https://extensions.gnome.org/extension/9031/hide-topbar/)
+- [Transparent Windows](https://extensions.gnome.org/extension/9027/transparent-windows/)
