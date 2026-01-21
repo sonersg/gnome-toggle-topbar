@@ -19,7 +19,7 @@ export default class ToggleTopbarExtension extends Extension {
 
     Main.wm.addKeybinding(
       'toggle-topbar-shortcut',
-      this.getSettings(),
+      this._settings,
       Meta.KeyBindingFlags.NONE,
       Shell.ActionMode.NORMAL,
       () => this._onShortcutPressed()
